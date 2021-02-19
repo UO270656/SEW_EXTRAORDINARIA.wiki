@@ -2,4 +2,4 @@ Desarrollo de la primera fase del proyecto:
 
 * [PRIMERA ENTRADA]
 
-[PRIMERA ENTRADA]: http://example2.com
+[PRIMERA ENTRADA]: https://github.com/UO270656/SEW_Extraordinaria/wiki/PRIMERA-ENTRADA
