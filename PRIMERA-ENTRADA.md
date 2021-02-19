@@ -1,4 +1,4 @@
-**Note:** TIP: 19/02/2021 21:09.{: .note}
+**FECHA:**  19/02/2021 21:09.
 ***
 # Trabajo realizado
 
